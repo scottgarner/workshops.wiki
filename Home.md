@@ -1,1 +1,1 @@
-Welcome to the p5.js-workshops wiki!
+November 1, 2011 – [Cornish College of the Arts](https://github.com/scottgarner/p5.js-workshops/wiki/Cornish-College-of-the-Arts)
