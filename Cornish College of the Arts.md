@@ -1,6 +1,6 @@
 ## Step One
 
-Make a free account at [codepen.io](http://codepen.io/). This will allow you to "fork" and experiment with the examples below and create new sketches of your own. A custom p5.js editor is in the works, but codepen works well for now.
+Make a free account at [codepen.io](http://codepen.io/). This will allow you to "fork" and experiment with the examples below and create new sketches of your own. A custom p5.js editor is on the way, but codepen works well for now.
 
 ## Background
 
@@ -16,12 +16,20 @@ The aim of p5 is to bring the ease and flexibility of Processing to your web bro
 
 ### Creative Code
 
+What does creative code even mean? Check out some projects at the following links.
+
 * [Processing Exhibition](http://processing.org/exhibition/)
 * [Creative Applications](http://creativeapplications.net/)
 
-## Web Basics
+### Web Basics
 
-At a very basic level, displaying information in a web browser involves three main components: HTML is responsible for the stucture and content of a page, CSS addresses the visual styling of a page and JavaScript adds the ability to manipulate content through code. There are definitely some exceptions and overlaps, but we needn't worry about them when getting started.
+At a very basic level, displaying information in a web browser involves three main components: HTML is responsible for the stucture and content of a page, CSS addresses the visual styling of a page and JavaScript adds the ability to manipulate content through code. There are definitely some exceptions and overlaps, but we needn't worry about them when getting started. For more info on all these and other web technologies, check out [W3Schools](http://http://www.w3schools.com/).
 
-We'll touch on some basics during the workshop, but if you're interested in these and other web-based technologies, [W3Schools](http://http://www.w3schools.com/) is a good place to start for examples and references.
+## Using p5.js
+
+The [Reference](http://p5js.org/reference/) and [Learn](http://p5js.org/learn/) sections of the p5 are super helpful!
+
+### Simple Drawing
+
+Function Basics
 
