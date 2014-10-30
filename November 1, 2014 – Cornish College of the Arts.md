@@ -1,0 +1,27 @@
+## Step One
+
+Make a free account at [codepen.io](http://codepen.io/). This will allow you to "fork" and experiment with the examples below and create new sketches of your own. A custom p5.js editor is in the works, but codepen works well for now.
+
+## Background
+
+### About Me
+
+I make things. The things I make are [here](http://scott.j38.net/).
+
+### Processing + p5.js
+
+Processing is a precursor/sister project to p5.js. Learn more at [processing.org](http://processing.org/). For a series of easy online lessons to get you started with Processing, check out [Hello Processing](http://hello.processing.org).
+
+The aim of p5 is to bring the ease and flexibility of Processing to your web browser. Visit [p5js.org](http://p5js.org/) to learn more or [Hello p5](http://hello.p5js.org) for an overview of its features.
+
+### Creative Code
+
+* [Processing Exhibition](http://processing.org/exhibition/)
+* [Creative Applications](http://creativeapplications.net/)
+
+## Web Basics
+
+At a very basic level, displaying information in a web browser involves three main components: HTML is responsible for the stucture and content of a page, CSS addresses the visual styling of a page and JavaScript adds the ability to manipulate content through code. There are definitely some exceptions and overlaps, but we needn't worry about them when getting started.
+
+We'll touch on some basics during the workshop, but if you're interested in these and other web-based technologies, [W3Schools](http://http://www.w3schools.com/) is a good place to start for examples and references.
+
