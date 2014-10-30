@@ -54,12 +54,21 @@ The [Reference](http://p5js.org/reference/) and [Learn](http://p5js.org/learn/) 
 
 ### More Topics
 
-* [Custom Functions]
-* [Events]
-* [Objects]
+* [Custom Functions](http://codepen.io/scottgarner/pen/BhCfl?editors=001)
+* [Events](http://codepen.io/scottgarner/pen/CeDlL?editors=001)
+* [Objects](http://codepen.io/scottgarner/pen/JkeFA?editors=001)
 
 ## Next Steps
 
 ### Life After CodePen
 
 Visit the p5.js [Getting Started](https://github.com/lmccart/p5.js/wiki/Getting-Started) page to learn how to work with the library outside of CodePen.
+
+### Using Addons
+
+* p5 dom addon
+* p5 sound addon
+
+### Play With Examples
+
+* Learning
