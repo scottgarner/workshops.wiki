@@ -1,5 +1,3 @@
-# Cornish College of the Arts
-
 ## Step One
 
 Make a free account at [codepen.io](http://codepen.io/). This will allow you to "fork" and experiment with the examples below and create new sketches of your own. A custom p5.js editor is in the works, but codepen works well for now.
