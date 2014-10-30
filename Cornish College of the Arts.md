@@ -33,16 +33,15 @@ The [Reference](http://p5js.org/reference/) and [Learn](http://p5js.org/learn/) 
 
 ### Simple Drawing
 
-Function Basics
-Background
-Shapes
-Fill and Stroke
+* [Function Basics](http://codepen.io/scottgarner/pen/JtGgA?editors=001)
+* Shapes (Coordinates)
+* Fill and Stroke
 
 ### Basic Interactivity
 
-Variables (MouseX, MouseY)
-Conditionals (Mouse Press)
-Symmetry
+* Variables (MouseX, MouseY)
+* Conditionals (Mouse Press)
+* Symmetry
 
 
 Custom Variables
@@ -53,4 +52,3 @@ Looping
 ### Life After CodePen
 
 Visit the p5.js [Getting Started](https://github.com/lmccart/p5.js/wiki/Getting-Started) page to learn how to work with the library outside of CodePen.
-
