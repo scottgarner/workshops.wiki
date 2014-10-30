@@ -34,8 +34,9 @@ The [Reference](http://p5js.org/reference/) and [Learn](http://p5js.org/learn/) 
 ### Simple Drawing
 
 * [Function Basics](http://codepen.io/scottgarner/pen/JtGgA?editors=001)
-* Shapes (Coordinates)
-* Fill and Stroke
+* [Drawing Shapes](http://codepen.io/scottgarner/pen/foHsn?editors=001)
+* [Fill and Stroke](http://codepen.io/scottgarner/pen/kdCae?editors=001)
+* [Grayscale and Alpha](http://codepen.io/scottgarner/pen/ktDiA?editors=001)
 
 ### Basic Interactivity
 
