@@ -48,6 +48,7 @@ The [Reference](http://p5js.org/reference/) and [Learn](http://p5js.org/learn/) 
 ### Loops and Animation
 
 * [Custom Variables](http://codepen.io/scottgarner/pen/tFBui?editors=001)
+* [Random Values](http://codepen.io/scottgarner/pen/KEDhA?editors=001)
 * [Looping](http://codepen.io/scottgarner/pen/bDHyh?editors=001)
 * [Animating with Math](http://codepen.io/scottgarner/pen/KJmgB?editors=001)
 
