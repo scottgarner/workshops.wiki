@@ -23,13 +23,34 @@ What does creative code even mean? Check out some projects at the following link
 
 ### Web Basics
 
-At a very basic level, displaying information in a web browser involves three main components: HTML is responsible for the stucture and content of a page, CSS addresses the visual styling of a page and JavaScript adds the ability to manipulate content through code. There are definitely some exceptions and overlaps, but we needn't worry about them when getting started. For more info on all these and other web technologies, check out [W3Schools](http://http://www.w3schools.com/).
+At a very basic level, displaying information in a web browser involves three main components: HTML is responsible for the stucture and content of a page, CSS addresses the visual styling of a page and JavaScript adds the ability to manipulate content through code.
+
+There are definitely some exceptions and overlaps, but we needn't worry about them when getting started. For more info on all these and other web technologies, check out [W3Schools](http://http://www.w3schools.com/).
 
 ## Using p5.js
 
-The [Reference](http://p5js.org/reference/) and [Learn](http://p5js.org/learn/) sections of the p5 are super helpful!
+The [Reference](http://p5js.org/reference/) and [Learn](http://p5js.org/learn/) sections of the p5 site are super helpful!
 
 ### Simple Drawing
 
 Function Basics
+Background
+Shapes
+Fill and Stroke
+
+### Basic Interactivity
+
+Variables (MouseX, MouseY)
+Conditionals (Mouse Press)
+Symmetry
+
+
+Custom Variables
+Looping
+
+## Next Steps
+
+### Life After CodePen
+
+Visit the p5.js [Getting Started](https://github.com/lmccart/p5.js/wiki/Getting-Started) page to learn how to work with the library outside of CodePen.
 
