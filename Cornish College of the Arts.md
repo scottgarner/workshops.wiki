@@ -40,13 +40,16 @@ The [Reference](http://p5js.org/reference/) and [Learn](http://p5js.org/learn/) 
 
 ### Basic Interactivity
 
-* Variables (MouseX, MouseY)
-* Conditionals (Mouse Press)
-* Symmetry
+* [Variables](http://codepen.io/scottgarner/pen/zgDtA?editors=001)
+* [Conditional Statements] (http://codepen.io/scottgarner/pen/LofAp?editors=001)
+* [Simple Drawing](http://codepen.io/scottgarner/pen/pKuit?editors=001)
+* [Symmetry Drawing](http://codepen.io/scottgarner/pen/LyAwf?editors=001)
 
+### Loops and Animation
 
-Custom Variables
-Looping
+* [Custom Variables](http://codepen.io/scottgarner/pen/tFBui?editors=001)
+* [Looping](http://codepen.io/scottgarner/pen/bDHyh?editors=001)
+* [Animating with Math](http://codepen.io/scottgarner/pen/KJmgB?editors=001)
 
 ## Next Steps
 
