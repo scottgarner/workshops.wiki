@@ -16,24 +16,24 @@ I make things. The things I make are [here](http://scott.j38.net/).
 
 Processing is a precursor/sister project to p5.js. Learn more at [processing.org](http://processing.org/). For a series of easy online lessons to get you started with Processing, check out [Hello Processing](http://hello.processing.org).
 
-The aim of p5 is to bring the ease and flexibility of Processing to your web browser. Visit [p5js.org](http://p5js.org/) to learn more or [Hello p5](http://hello.p5js.org) for an overview of its features.
+The aim of p5 is to bring the ease and flexibility of Processing to your web browser. Visit [p5js.org](http://p5js.org/) to learn more or check out [Hello p5](http://hello.p5js.org) for an overview of its features.
 
 ### Creative Code
 
-What does creative code even mean? Check out some projects at the following links.
+What does creative code even mean? See some example projects on the following pages.
 
 * [Processing Exhibition](http://processing.org/exhibition/)
 * [Creative Applications](http://creativeapplications.net/)
 
 ### Web Basics
 
-At a very basic level, displaying information in a web browser involves three main components: HTML is responsible for the stucture and content of a page, CSS addresses the visual styling of a page and JavaScript adds the ability to manipulate content through code.
+Displaying information in a web browser involves three main components: HTML is responsible for the stucture and content of a page, CSS addresses the visual styling of a page and JavaScript adds the ability to manipulate content through code.
 
-There are definitely some exceptions and overlaps, but we needn't worry about them when getting started. For more info on all these and other web technologies, check out [W3Schools](http://http://www.w3schools.com/).
+There are definitely some exceptions and overlaps, but we needn't worry about them when getting started. For more info on these and other web technologies, check out [W3Schools](http://http://www.w3schools.com/).
 
 ## Using p5.js
 
-The [Reference](http://p5js.org/reference/) and [Learn](http://p5js.org/learn/) sections of the p5 site are super helpful!
+The [Reference](http://p5js.org/reference/) section of the p5 site contains documentation for all of the functions we'll cover in this workshop.
 
 ### Simple Drawing
 
@@ -66,7 +66,7 @@ The [Reference](http://p5js.org/reference/) and [Learn](http://p5js.org/learn/) 
 
 ### Life After CodePen
 
-Visit the p5.js [Getting Started](https://github.com/lmccart/p5.js/wiki/Getting-Started) page to learn how to work with the library outside of CodePen.
+* Visit the p5.js [Getting Started](https://github.com/lmccart/p5.js/wiki/Getting-Started) page to learn how to work with the library outside of CodePen.
 
 ### Play With Examples
 
