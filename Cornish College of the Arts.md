@@ -1,3 +1,5 @@
+This workshop is an introduction to p5.js, a new tool for creative coding in a web browser. The aim is to add basic programming techniques to your toolkit as a designer or artist, offering a whole new range of possibilities for interactivity and animation. p5 is designed to bring designers and visual artists into the world of programming, so many of the workshop's concepts will translate directly from software you're already accustomed to. We'll begin at square one, so absolutely no programming or web development experience is required.
+
 ## Step One
 
 Make a free account at [codepen.io](http://codepen.io/). This will allow you to "fork" and experiment with the examples below and create new sketches of your own. A custom p5.js editor is on the way, but codepen works well for now.
