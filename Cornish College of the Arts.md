@@ -63,6 +63,7 @@ The [Reference](http://p5js.org/reference/) section of the p5 site contains docu
 * [Custom Functions](http://codepen.io/scottgarner/pen/BhCfl?editors=001)
 * [Events](http://codepen.io/scottgarner/pen/CeDlL?editors=001)
 * [Objects](http://codepen.io/scottgarner/pen/JkeFA?editors=001)
+* [Libraries](http://codepen.io/scottgarner/pen/jyiKs?editors=011)
 
 ## Next Steps
 
