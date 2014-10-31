@@ -62,13 +62,13 @@ The [Reference](http://p5js.org/reference/) and [Learn](http://p5js.org/learn/) 
 
 ## Next Steps
 
-### Play With Examples
-
-* p5's [Learn](http://p5js.org/learn/) has tutorials and examples to take you further
-
 ### Life After CodePen
 
 Visit the p5.js [Getting Started](https://github.com/lmccart/p5.js/wiki/Getting-Started) page to learn how to work with the library outside of CodePen.
+
+### Play With Examples
+
+* Visit the p5.js [Learn](http://p5js.org/learn/) page for tutorials and examples to take you further
 
 ### Using Libraries
 
