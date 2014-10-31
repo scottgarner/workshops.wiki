@@ -1,10 +1,12 @@
 This workshop is an introduction to p5.js, a new tool for creative coding in a web browser. The aim is to add basic programming techniques to your toolkit as a designer or artist, offering a whole new range of possibilities for interactivity and animation.
 
-p5 is designed to bring designers and visual artists into the world of programming, so many of the workshop's concepts will translate directly from software you're already accustomed to. We'll begin at square one, so absolutely no programming or web development experience is required.
+p5 is designed to bring designers and visual artists into the world of programming, so many of this workshop's concepts will translate directly from software you're already accustomed to. We'll begin at square one, so absolutely no programming or web development experience is required.
 
 ## Step One
 
-Make a free account at [codepen.io](http://codepen.io/). This will allow you to "fork" and experiment with the examples below and create new sketches of your own. A custom p5.js editor is on the way, but codepen works well for now.
+Make a free account at [codepen.io](http://codepen.io/). This will allow you to "fork" and experiment with the examples below and create new sketches of your own. A custom p5.js editor is on the way, but CodePen works well for now.
+
+We need change one setting on CodePen to make it work with p5, but we'll cover that later on.
 
 ## Background
 
@@ -14,20 +16,20 @@ I make things. The things I make are [here](http://scott.j38.net/).
 
 ### Processing + p5.js
 
-Processing is a precursor/sister project to p5.js. Learn more at [processing.org](http://processing.org/). For a series of easy online lessons to get you started with Processing, check out [Hello Processing](http://hello.processing.org).
+Processing is a precursor/sister project to p5.js. Learn more at [processing.org](http://processing.org/). For a series of simple online lessons to get you started with Processing, check out [Hello Processing](http://hello.processing.org).
 
 The aim of p5 is to bring the ease and flexibility of Processing to your web browser. Visit [p5js.org](http://p5js.org/) to learn more or check out [Hello p5](http://hello.p5js.org) for an overview of its features.
 
 ### Creative Code
 
-What does creative code even mean? See some example projects on the following pages.
+What does creative code even mean? See some example projects on the sites below.
 
 * [Processing Exhibition](http://processing.org/exhibition/)
 * [Creative Applications](http://creativeapplications.net/)
 
 ### Web Basics
 
-Displaying information in a web browser involves three main components: HTML is responsible for the stucture and content of a page, CSS addresses the visual styling of a page and JavaScript adds the ability to manipulate content through code.
+Displaying information in a web browser involves three main components: HTML is responsible for the stucture and content of a page, CSS addresses the visual styling and layout of a page and JavaScript adds the ability to manipulate content through code.
 
 There are definitely some exceptions and overlaps, but we needn't worry about them when getting started. For more info on these and other web technologies, check out [W3Schools](http://http://www.w3schools.com/).
 
@@ -70,7 +72,7 @@ The [Reference](http://p5js.org/reference/) section of the p5 site contains docu
 
 ### Play With Examples
 
-* Visit the p5.js [Learn](http://p5js.org/learn/) page for tutorials and examples to take you further
+* Visit the p5.js [Learn](http://p5js.org/learn/) page for tutorials and examples to take you further.
 
 ### Using Libraries
 
