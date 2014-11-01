@@ -81,3 +81,11 @@ These [libraries](http://p5js.org/libraries/) extend the functionality of p5.
 
 * [p5.dom](http://p5js.org/reference/#/libraries/p5.dom) allows you to create and interact with page elements
 * [p5.sound](http://p5js.org/reference/#/libraries/p5.sound) allows you to play and generate sound in the browser
+
+### Processing Resources
+
+Processing syntax is a bit different from p5, but most of the concepts still apply. You can also visit [this guide](https://github.com/lmccart/p5.js/wiki/Processing-transition) to learn about translating code from Processing to p5.
+
+* http://hello.processing.org/
+* http://icm.shiffman.net/
+* http://video.natureofcode.com/
