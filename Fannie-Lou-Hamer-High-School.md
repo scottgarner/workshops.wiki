@@ -2,10 +2,6 @@ This workshop is a brief introduction to the world of creative technology. The a
 
 p5 is designed to bring designers and visual artists into the world of programming. We'll begin at square one, so absolutely no programming or web development experience is required.
 
-## Step One
-
-Make a free account at [codepen.io](http://codepen.io/). This will allow you to "fork" and experiment with the examples below and create new sketches of your own. We need change one setting on CodePen to make it work with p5, but we'll cover that later on.
-
 ## Part One
 
 ### About Me
@@ -24,17 +20,21 @@ Scott graduated Summa Cum Laude from Cornish College of the Arts in 2010 with a 
 
 #### Software
 
-[Processing](https://processing.org)
-[Three.js](http://threejs.org)
-[Unity 3D](https://unity3d.com)
+* [Processing](https://processing.org)
+* [Three.js](http://threejs.org)
+* [Unity 3D](https://unity3d.com)
 
 #### Hardware
 
-[Arduino](https://www.arduino.cc)
-[Raspberry Pi](https://www.raspberrypi.org)
-[Sparkfun Electronics](https://www.sparkfun.com)
+* [Arduino](https://www.arduino.cc)
+* [Raspberry Pi](https://www.raspberrypi.org)
+* [Sparkfun Electronics](https://www.sparkfun.com)
 
 ## Part Two
+
+### Step One
+
+Make a free account at [codepen.io](http://codepen.io/). This will allow you to "fork" and experiment with the examples below and create new sketches of your own. We need change one setting on CodePen to make it work with p5, but we'll cover that later on.
 
 ### Processing + p5.js
 
