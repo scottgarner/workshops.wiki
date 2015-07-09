@@ -16,6 +16,21 @@ Scott Garner is a multidisciplinary artist who strives to unite technical, desig
 
 Scott graduated Summa Cum Laude from Cornish College of the Arts in 2010 with a BFA in Design and earned an MPS in Interactive Telecommunications from New York University in 2014.
 
+### Selected Works
+
+[TypeStar](http://www.scottmadethis.net/interactive/typestar/) (2008)
+[Piano Gloves](http://www.scottmadethis.net/interactive/piano_gloves/) (2009)
+[Masterpiece](http://www.scottmadethis.net/interactive/masterpiece/) (2010)
+[Mission Control](http://www.scottmadethis.net/interactive/mission_control/) (2011)
+[Still Life](http://www.scottmadethis.net/interactive/still_life/) (2012)
+[The Beetbox](http://www.scottmadethis.net/interactive/beetbox/) (2012)
+[Heart On Your Sleeve](http://www.scottmadethis.net/interactive/heartonyoursleeve/) (2012)
+[Hell Is Other People](http://www.scottmadethis.net/interactive/hellisotherpeople/) (2013)
+[Reach](http://www.scottmadethis.net/interactive/reach/) (2013)
+[The Watchmen](http://www.scottmadethis.net/interactive/the_watchmen/) (2014)
+[Volotic](http://www.scottmadethis.net/interactive/volotic/) (2014)
+[Soundscape](http://www.scottmadethis.net/interactive/soundscape/) (2015)
+
 ### My Tools
 
 #### Software
