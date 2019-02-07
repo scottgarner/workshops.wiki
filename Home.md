@@ -1,3 +1,3 @@
 * [Survey of 21st Century Storytelling](https://github.com/scottgarner/workshops/wiki/Survey-of-21st-Century-Storytelling) • PNCA • February 6, 2019
 * [Introduction to Creative Technology](https://github.com/scottgarner/p5.js-workshops/wiki/Fannie-Lou-Hamer-High-School) • Fannie Lou Hamer High School • July 10, 2015
-* November 1, 2014 – [Cornish College of the Arts](https://github.com/scottgarner/p5.js-workshops/wiki/Cornish-College-of-the-Arts)
+* [Introduction to p5.js](https://github.com/scottgarner/p5.js-workshops/wiki/Cornish-College-of-the-Arts) • Cornish College of the Arts • November 1, 2014
