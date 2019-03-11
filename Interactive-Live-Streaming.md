@@ -1,7 +1,3 @@
-# Interactive Live Streaming
-
----
-
 ## Intro
 
 * My background.
