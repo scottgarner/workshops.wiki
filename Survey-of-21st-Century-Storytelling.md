@@ -1,9 +1,3 @@
-***
-
-# Survey of 21st Century Storytelling
-
-***
-
 ## My Background
 
 * BFA in Motion Design 
