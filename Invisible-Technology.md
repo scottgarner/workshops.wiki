@@ -208,3 +208,66 @@ void loop()
   delay(10);
 }
 ```
+
+```
+// Vibration sensing example.
+
+const int PIEZO_PIN = A0;
+const int LED_PIN =  13;
+
+void setup() 
+{
+  pinMode(LED_PIN, OUTPUT);
+
+  Serial.begin(9600);
+}
+
+void loop() 
+{
+
+  int piezoLevel = analogRead(PIEZO_PIN);
+
+  if (piezoLevel > 12) {
+    digitalWrite(LED_PIN, HIGH);
+  } else {
+    digitalWrite(LED_PIN, LOW);
+  }
+  
+  Serial.println(piezoLevel);
+
+}
+```
+
+```
+// Photoresistor example.
+// https://www.instructables.com/id/How-to-use-a-photoresistor-or-photocell-Arduino-Tu/
+
+
+int PHOTO_PIN = A0;
+int LED_PIN = 10;
+
+void setup() {
+  pinMode(PHOTO_PIN, INPUT);
+  pinMode(LED_PIN, OUTPUT);
+  
+  Serial.begin(9600);
+}
+
+void loop() {
+
+  int photoLevel = analogRead(PHOTO_PIN);
+
+  if (photoLevel < 200) {
+    digitalWrite(LED_PIN, HIGH);
+  } else {
+    digitalWrite(LED_PIN, LOW); 
+  }
+  
+  Serial.println(photoLevel);
+
+  byte data = photoLevel/4;
+  Serial.write(data);
+
+  delay(1000.0/30.0);
+}
+```
