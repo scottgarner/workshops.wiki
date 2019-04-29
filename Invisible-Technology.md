@@ -169,3 +169,42 @@
 
 * Copper tape, foil, conductive thread, conductive ink, graphite, wire as conductors.
 * Paper, wood veneer, vinyl, fabric as substrates.
+
+---
+
+## Arduino Examples
+
+```
+// Touch sensing example.
+// Requires capacitivesensor library.
+// https://playground.arduino.cc/Main/CapacitiveSensor?from=Main.CapSense
+
+#include <CapacitiveSensor.h>
+
+int LED_PIN = 13;
+
+CapacitiveSensor cs = CapacitiveSensor(4, 2);
+
+void setup()
+{
+  pinMode(LED_PIN, OUTPUT);
+
+  Serial.begin(9600);
+}
+
+void loop()
+{
+  long csLevel =  cs.capacitiveSensor(30);
+
+  if (csLevel > 1000) {
+    digitalWrite(LED_PIN, HIGH);
+  } else {
+    digitalWrite(LED_PIN, LOW);
+  }
+
+  Serial.println(csLevel);
+
+
+  delay(10);
+}
+```
