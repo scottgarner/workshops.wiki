@@ -1,5 +1,3 @@
-# Unity Networking Basics
-
 * [Example Server](https://glitch.com/~atlas-workshop-server)
 * [Example Unity Project](https://github.com/scottgarner/AtlasUnityExamples)
 
