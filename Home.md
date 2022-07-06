@@ -1,3 +1,4 @@
+* [Making Things Make Music](https://github.com/scottgarner/workshops/wiki/Making-Things-Make-Music) • RAHS • July 6, 2022
 * [Unity Networking](https://github.com/scottgarner/workshops/wiki/Unity-Networking) • CU Atlas Institute • November 11, 2020
 * [Invisible Technology](https://github.com/scottgarner/workshops/wiki/Invisible-Technology) • PNCA • April 16 and 23, 2019
 * [Interactive Live Streaming](https://github.com/scottgarner/workshops/wiki/Interactive-Live-Streaming) • PNCA • March 9, 2019
