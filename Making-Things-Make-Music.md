@@ -1,9 +1,4 @@
-# Making Things Make Music
-
----
-
 ## Hello, I'm Scott Garner
-
 
 I am a multidisciplinary artist working to unite technical, design and craft skills into a cohesive creative voice.
 
@@ -67,7 +62,6 @@ We'll be looking at tools built on the WebAudio API.
 * Companion sound library for [p5.js](https://p5js.org/).
 * On-line [reference](https://p5js.org/reference/#/libraries/p5.sound).
 * [Basic example](https://replit.com/@scottgarner/p5-sound-basic?v=1) on Replit.
-
 
 ---
 
