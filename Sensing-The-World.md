@@ -1,5 +1,3 @@
-# Sensing The World
-
 ---
 
 ## Hello, I'm Scott Garner
