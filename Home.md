@@ -1,3 +1,4 @@
+* [Augmented Placemaking](https://github.com/scottgarner/workshops/wiki/Augmented-Placemaking) • CETI • August 3, 2022
 * [Going Deeper With Microcontrollers](https://github.com/scottgarner/workshops/wiki/Going-Deeper-With-Microcontrollers) • CETI • July 25, 2022
 * [Sensing The World](https://github.com/scottgarner/workshops/wiki/Sensing-The-World) • CETI • July 19, 2022
 * [Making Things Make Music](https://github.com/scottgarner/workshops/wiki/Making-Things-Make-Music) • RAHS • July 6, 2022
