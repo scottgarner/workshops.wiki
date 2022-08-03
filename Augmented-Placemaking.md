@@ -1,8 +1,17 @@
----
 
 ## Hello, I'm Scott Garner
 
 I am a multidisciplinary artist working to unite technical, design and craft skills into a cohesive creative voice.
+
+---
+
+### Prelude
+
+If I'm boring, play with these...
+
+* [8th Wall](https://www.8thwall.com)
+* [three.js](https://threejs.org)
+* [Glitch](https://glitch.com)
 
 ---
 
