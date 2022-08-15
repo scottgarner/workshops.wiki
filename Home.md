@@ -1,4 +1,4 @@
-* [Interactive Murals](https://github.com/scottgarner/workshops/wiki/Interactive-Murals) • CETI • August 15, 2022
+* [Interactive Projections](https://github.com/scottgarner/workshops/wiki/Interactive-Projections) • CETI • August 15, 2022
 * [Augmented Placemaking](https://github.com/scottgarner/workshops/wiki/Augmented-Placemaking) • CETI • August 3, 2022
 * [Going Deeper With Microcontrollers](https://github.com/scottgarner/workshops/wiki/Going-Deeper-With-Microcontrollers) • CETI • July 25, 2022
 * [Sensing The World](https://github.com/scottgarner/workshops/wiki/Sensing-The-World) • CETI • July 19, 2022
