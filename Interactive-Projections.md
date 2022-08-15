@@ -65,7 +65,7 @@
 ### Hello CETI
 
 * [Code](https://glitch.com/edit/#!/ceti)
-* [Canvas](https://ceti.glitch.me)
+* [Canvas](https://ceti.glitch.me/canvas)
 * [Live Site](https://ceti.glitch.me)
 
 ---
